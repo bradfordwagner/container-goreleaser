@@ -3,7 +3,7 @@ flavor: mirror
 builds:
     - repo: goreleaser/goreleaser
       repo_override: goreleaser
-      tag: v2.20.5
+      tag: v2.20.6
       archs:
         - linux/amd64
         - linux/arm64
